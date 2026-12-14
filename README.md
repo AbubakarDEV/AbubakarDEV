@@ -6,7 +6,7 @@
   <a href="https://www.linkedin.com/in/abubakar-jilani/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   <a href="mailto:abubakarjilani99@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
   <a href="https://www.linkedin.com/in/abubakar-jilani/"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" /></a>
-  <img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&style=for-the-badge&color=E0234E&label=Profile+Views" />
+  <img src="https://komarev.com/ghpvc/?username=AbubakarDEV&style=for-the-badge&color=E0234E&label=Profile+Views" />
 </p>
 
 </div>
