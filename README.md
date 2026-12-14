@@ -15,14 +15,14 @@
 
 ### 🚀 About Me
 
-I'm a **Senior Software Engineer** with **[X]+ years** of experience building production-grade web apps with the **MERN** and **MEAN** stacks, and backends built on **NestJS**.
+I'm a **Senior Software Engineer** with **5+ years** of experience building production-grade web apps with the **MERN** and **MEAN** stacks, and backends built on **NestJS**, **NodeJS** and **NodeJS**.
 
 - 🏗️ I design **scalable, modular backends**: REST, GraphQL, microservices and event-driven systems
 - ⚡ I care about **performance, clean architecture and developer experience**
 - 🧪 I test what I ship: unit, integration and e2e
 - 👥 I mentor engineers, review code and turn product ideas into reliable software
-- 🌱 Currently exploring: **[AI agents with NestJS / distributed systems / Kubernetes]**
-- 💬 Ask me about: **Node.js, NestJS, React, Angular, MongoDB, system design**
+- 🌱 Currently exploring: **[AI agents with NestJS / distributed systems / DEVOPS]**
+- 💬 Ask me about: **Node.js, NestJS, React, NextJS, Angular, MongoDB, system design**
 
 ```ts
 const engineer = {
